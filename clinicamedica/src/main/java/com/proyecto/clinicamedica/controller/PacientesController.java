@@ -24,14 +24,14 @@ public class PacientesController {
     }
 
   
-   /*  @PostMapping("/registrarPaciente")
+    @PostMapping("/registrarPaciente")
     public Pacientes registrarPaciente(@RequestBody Pacientes paciente) {
         return service.guardarPaciente(paciente);
-    }*/
+    }
 
   
-    @PostMapping("/registroCompleto")
+   /* @PostMapping("/registroCompleto")
     public Citas registrarCompleto(@RequestBody Pacientes paciente) {
         return service.registrarPacienteYAsignarCita(paciente);
-    }
+    }*/
 }

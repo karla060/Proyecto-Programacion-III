@@ -10,8 +10,22 @@ import com.proyecto.clinicamedica.repository.CitasRepository;
 import com.proyecto.clinicamedica.repository.MedicosRepository;
 import com.proyecto.clinicamedica.repository.PacientesRepository;
 import java.util.List;
-
 @Service
+public class PacienteService {
+
+        @Autowired
+    private PacientesRepository pacientesRepo; 
+
+    public Pacientes guardarPaciente(Pacientes paciente) {
+    return pacientesRepo.save(paciente);
+}
+
+public List<Pacientes> obtenerPacientes() {
+    return pacientesRepo.findAll();
+}
+}
+
+/*@Service
 public class PacienteService {
 
     @Autowired
@@ -58,6 +72,6 @@ public class PacienteService {
         return pacientesRepo.save(paciente);
     } 
 }
-
+*/
 
  

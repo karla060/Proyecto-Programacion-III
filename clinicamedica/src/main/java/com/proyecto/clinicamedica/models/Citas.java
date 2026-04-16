@@ -24,7 +24,11 @@ public class Citas {
     @JoinColumn(name = "id_medico")
     private Medicos medico;
 
-    private java.sql.Date fecha_cita;
-    private java.sql.Time hora_cita;
+    @Column(name = "fecha_cita")
+    private java.sql.Date fechaCita;
+
+    @Column(name = "hora_cita")
+    private java.sql.Time horaCita;
+
     private String ubicacion;
 }
